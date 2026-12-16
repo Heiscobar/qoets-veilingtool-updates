@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <gupdate xmlns='http://www.google.com/update2/response' protocol='2.0'>
   <app appid='nmiknnnelhfiabbcogmhlnplnjgblkcd'>
-    <updatecheck codebase='https://heiscobar.github.io/qoets-veilingtool-updates/pilot/veilingtool-1.0.41.crx' version='1.0.41' hash_sha256='3a582f4a5aee0b55a25b566bf1d0a82c1c2a6299603f83040f95f58e6a99b325' />
+    <updatecheck codebase='https://heiscobar.github.io/qoets-veilingtool-updates/pilot/veilingtool-1.0.43.crx' version='1.0.43' hash_sha256='e232b910306bf94c992b287c4a6caca593545b1a2049e706bf514525f24f1de5' />
   </app>
 </gupdate>
